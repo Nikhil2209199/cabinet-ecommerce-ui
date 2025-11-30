@@ -1,0 +1,137 @@
+.home-container {
+  background: #fff;
+}
+
+/* HERO BANNER */
+.hero-banner {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: #ffe066;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.hero-left {
+  max-width: 40%;
+}
+
+.hero-left h1 {
+  font-size: 38px;
+  font-weight: bold;
+}
+
+.hero-left p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #333;
+}
+
+.hero-left button {
+  margin-top: 20px;
+  background-color: #ec008c;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hero-right img {
+  width: 350px;
+}
+
+/* CATEGORY SECTION */
+.category-section {
+  margin: 40px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.category-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  background: #f7f7f7;
+  padding: 20px;
+  width: 180px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card img {
+  width: 120px;
+}
+
+/* FEATURED PRODUCTS */
+.product-grid {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product-card {
+  width: 220px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.product-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-card button {
+  margin-top: 10px;
+  background: #ec008c;
+  color: #fff;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* USP Section */
+.usp-bar {
+  display: flex;
+  justify-content: space-around;
+  background: #fafafa;
+  padding: 25px 0;
+  margin-top: 40px;
+}
+
+.usp-item {
+  text-align: center;
+  width: 180px;
+}
+
+.usp-item img {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+.usp-item p {
+  font-size: 14px;
+  color: #444;
+}

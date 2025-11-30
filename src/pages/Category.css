@@ -1,0 +1,42 @@
+/* ===== Category Page Layout ===== */
+
+.category-page {
+  padding: 30px 0;
+}
+
+/* Heading */
+.category-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 25px;
+  text-transform: capitalize;
+  border-left: 5px solid #e4007c;
+  padding-left: 12px;
+}
+
+/* Product Grid spacing */
+.category-products {
+  margin-top: 20px;
+}
+
+/* Center empty state message */
+.no-products {
+  text-align: center;
+  font-size: 18px;
+  padding: 40px 0;
+  font-weight: 500;
+  color: #666;
+}
+
+/* Optional container padding override */
+.container {
+  max-width: 1250px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 576px) {
+  .category-title {
+    font-size: 22px;
+  }
+}
